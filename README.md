@@ -6,7 +6,7 @@ A minimal standalone Tunnelde plugin maintained by YOUR_NAME. This generated rep
 
 1. Select **Use this template** to create your own repository.
 2. Run `npm ci --ignore-scripts`.
-3. Run `npm run init -- my-plugin "My Plugin" my-account my-repository`. Add `--runtime frontend`, `--runtime theme` or `--runtime declarative` to choose another starter.
+3. Run `node scripts/init.mjs my-plugin "My Plugin" my-account my-repository`. Add `--runtime frontend`, `--runtime theme` or `--runtime declarative` before the plugin ID to choose another starter.
 4. Run `npm run build`, `npm run verify`, and `npm run package`. Before changing the template itself, also run `npm run verify:template`; CI checks a freshly initialized plugin and executes its verified ZIP without installed dependencies on Node 22 and 24.
 5. Install `artifacts/<id>-<version>.zip` through Tunnelde's Plugins page.
 6. Set the same version in package.json and tunnelde-plugin.json, commit, then push `vX.Y.Z`. The Release workflow publishes immutable ZIP, SHA256SUMS and marketplace.json assets independently.
